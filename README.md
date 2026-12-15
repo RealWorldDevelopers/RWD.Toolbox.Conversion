@@ -1,3 +1,5 @@
+**Work on the project has stopped**
+
 RWD.Toolbox.Conversion
 ================
 A .NET Core Library to assist with converting units of measure.
